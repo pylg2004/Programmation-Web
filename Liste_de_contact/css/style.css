@@ -1,0 +1,255 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Entête de page  */
+header {
+    border-bottom: 5px solid red;
+
+    border-bottom-left-radius: 50%;
+}
+
+header .navigation {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 2em;
+    background: linear-gradient(to left, blue 10%, blue 30%, rgba(255, 0, 0, .9) 60%, red 70%, red);
+    color: white;
+    padding: 20px;
+    font-size: 1.5rem;
+    position: fixed;
+    width: 100vw;
+    height: 70px;
+    z-index: 999;
+    border-bottom: 5px solid white;
+}
+header ul {
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    gap: 1rem;
+    list-style: none;
+    font-size: 1rem;
+    }
+
+header ul li,
+header ul li a {
+    color: white;
+    text-decoration: none;
+    /* padding: px; */
+}
+
+
+
+header ul li a:hover {
+    color: red;
+    background-color: white;
+    /* border-radius: 10px; */
+    padding: 20px;
+    border-bottom: 5px solid red;
+    border-top: 5px solid red;
+
+    border-bottom-left-radius: 50px;
+
+    border-top-right-radius: 50px;
+}
+
+/* Accueil */
+
+.accueil {
+    width: 100vw;
+    height: 90vh;
+    background: url(../images/BG2.jpg) center/cover;
+    background-repeat: no-repeat;
+    /* background: url("../images/BG.jpg"); */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* position: relative; */
+    padding-top: 70px;
+    /* top: 100px; */
+}
+
+.bg_black {
+    background: rgba(0, 0, 0, .6);
+    background-attachment: fixed;
+    background-position: 0%;
+    width: 100vw;
+    height: 79vh;
+    padding-top: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    flex-direction: column;
+    gap: 30px;
+    padding: 50px;
+}
+
+.bg_black h1{
+    font-size: 4rem;
+    text-align: center;
+}
+
+.boules {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.boule1,
+.boule2,
+.boule3,
+.boule4,
+.boule5,
+.boule6 {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+
+.boule1 {
+    background: #000;
+    animation: db1 2s infinite alternate;
+}
+
+@keyframes db2 {
+    0%{
+        transform: translateX(10px);
+    }
+    100%{
+        transform: translateX(-30px);
+
+    }
+}
+
+@keyframes db1 {
+    0% {
+        transform: translateX(-20px);
+    }
+
+    100% {
+        transform: scale(2)
+    }
+}
+
+.boule2 {
+    background-color: red;
+    transform: translate(50, 0);
+    animation: db1 2s infinite alternate;
+}
+
+
+
+.boule3 {
+    background-color: wheat;
+    animation: db1 2s infinite alternate;
+
+}
+
+
+.boule4 {
+    background-color: red;
+    animation: db2 2s infinite alternate;
+
+}
+
+.boule5 {
+    background-color: wheat;
+    animation: db2 2s infinite alternate;
+
+}
+
+.boule6 {
+    background-color: blue;
+    animation: db2 2s infinite alternate;
+
+}
+
+
+
+/* Corps de la page  */
+
+
+/* section La liste de mes contacts  */
+
+.Mes_contacts {
+    padding: 20px;
+}
+
+.Mes_contacts h1 {
+    text-align: center;
+}
+
+.container_contacts {
+    width: 500px;
+    margin: 20px auto;
+    padding: 10px;
+}
+
+.contact {
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap: 20px;
+    margin: 5px;
+    padding: 10px;
+    border: 1px solid red;
+    border-radius: 20px;
+}
+
+.contact:hover {
+    cursor: pointer;
+    background-color: rgb(221, 218, 218);
+}
+
+.image_contact img {
+    border: 1px solid red;
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+}
+
+/* Fin de la partie corps de la page  */
+
+
+/* Pied de la page */
+
+footer{
+    border-top: 5px solid red;
+    border-radius: 50%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+footer .container_if{
+    text-align: center;
+    width: 100vw;
+    font-size: 1.1rem;
+    padding: 30px;
+    background-color: grey;
+    color: white;
+}
+
+.container_if a{
+    color: white;
+    position: sticky;
+    bottom: 30px;
+    left: 1000px;
+    background-color: grey;
+    padding: 10px;
+    border-radius: 50%;
+    border: 1px solid white;
+    
+}
+
+
+/* Fin Pied de page  */
