@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pierre Yann Lelay | Portfolio</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <meta name="description"
+    content="Portfolio de Yann Lelay PIERRE — développeur web & mobile. Projets, compétences et contact.">
+</head>
+
+<body>
+  <header>
+    <nav>
+      <a class="logo" href="#accueil">YL PIERRE</a>
+      <ul class="nav-menu" role="navigation" aria-label="Navigation principale">
+        <li><a href="#accueil">Accueil</a></li>
+        <li><a href="#apropos">À propos</a></li>
+        <li><a href="#competences">Compétences</a></li>
+        <li><a href="#projets">Portfolio</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section id="accueil" class="hero" aria-label="Accueil">
+      <article class="hero-content">
+        <figure>
+          <img class="hero-profile" src="images/moi.png" alt="Photo de profil de PIERRE Yann Lelay">
+        </figure>
+        <h1>PIERRE Yann Lelay</h1>
+        <p class="intro-text">Développeur Web et Mobile</p>
+        <p class="intro-desc">Laissez-moi développer votre site Web pro de A à Z et vos applications mobiles.</p>
+        <div class="hero-contact">
+          <p><a href="mailto:pierreyannlelaylegenie@gmail.com">pierreyannlelaylegenie@gmail.com</a></p>
+          <p><a href="tel:+50948557364">+(509) 4855 - 7364</a></p>
+        </div>
+        <p>
+          <a class="nav-btn" href="#contact">Me contacter</a>
+        </p>
+      </article>
+    </section>
+
+    <section class="tagline">
+      <p>Laissez-moi développer votre site Web pro de A à Z et vos applications mobiles</p>
+    </section>
+
+    <section id="apropos" class="about" aria-labelledby="apropos-title">
+      <h2 id="apropos-title">À propos de moi</h2>
+      <div class="about-container">
+        <figure>
+          <img class="profile-img" src="images/moi.png" alt="Photo de profil de PIERRE Yann Lelay">
+        </figure>
+
+        <article class="about-content">
+          <p>Je suis Développeur Web et Mobile.</p>
+          <p>Le développement informatique est pour moi une passion, à chaque fois que je me trouve dans un projet, je
+            me sens plus fort qu'avant.</p>
+          <p>La qualité et l'efficacité de votre site ou de vos applications dépendent de la compétence du programmeur.
+          </p>
+          <p><a href="#competences" class="nav-btn">En savoir plus</a></p>
+        </article>
+      </div>
+    </section>
+    <section id="competences" class="competences">
+      <h2>Mes compétences</h2>
+      <div class="skills-container">
+        <article class="skill-card">
+          <img src="images/web.png" alt="Icône développement web">
+          <div class="skill-info">
+            <h3>Développement Web</h3>
+            <p>Technologies utilisées : HTML, CSS, BOOTSTRAP, JAVASCRIPT, PHP, DJANGO</p>
+          </div>
+        </article>
+        <article class="skill-card">
+          <img src="images/apk.png" alt="Icône applications mobiles">
+          <div class="skill-info">
+            <h3>Applications Mobiles</h3>
+            <p>Technologies utilisées : JAVA, PYTHON</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="projets" class="projects" aria-labelledby="projets-title">
+      <h2 id="projets-title">Portfolio</h2>
+      <div class="projects-container">
+        <article class="project-card">
+          <div class="card-inner">
+            <div class="card-front">
+              <img src="images/genie coing.png" alt="Logo Genie Coding Haiti">
+            </div>
+            <div class="card-back">
+              <h3>Genie Coding Haiti</h3>
+              <p>Une communauté de développeur active.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="card-inner">
+            <div class="card-front">
+              <img src="images/citation du jour.png" alt="Logo Citation Du Jour">
+            </div>
+            <div class="card-back">
+              <h3>Citation Du Jour</h3>
+              <p>Une application mobile visant à motiver ...</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Me contacter</h2>
+      <div class="contact-container">
+        <address class="contact-info">
+          <h3>Contacts Rapides</h3>
+          <div class="contact-item">
+            <span class="icon">✉</span>
+            <a href="mailto:pierreyannlelaylegenie@gmail.com">Par email</a>
+          </div>
+          <div class="contact-item">
+            <span class="icon">☎</span>
+            <a href="tel:+50948557364">+509 48557364</a>
+          </div>
+          <div class="contact-item">
+            <span class="icon">f</span>
+            <a href="https://www.facebook.com/profile.php?id=100085474251733">Ing Yann Lelay PIERRE</a>
+          </div>
+          <div class="contact-item">
+            <span class="icon">w</span>
+            <a href="https://wa.me/50948557364?text=Salut%20Yann%20Lelay%20PIERRE%20je%20souhaite%20en%20savoir%20plus">+509
+              48557364</a>
+          </div>
+        </address>
+
+        <form class="contact-form" action="#" method="post">
+          <h3>Formulaire</h3>
+          <label for="email-form">Entrez votre email</label>
+          <input id="email-form" name="email" type="email" placeholder="Entrez votre email" required>
+
+          <label for="sujet">Entrez votre sujet</label>
+          <input id="sujet" name="sujet" type="text" placeholder="Entrez votre sujet" required>
+
+          <label for="message-form">Écrire votre message ici...</label>
+          <textarea id="message-form" name="message" rows="5" placeholder="Ecrire votre message ici..."
+            required></textarea>
+
+          <button class="submit-btn" type="submit">Envoyer</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Yann Lelay PIERRE © 2025 Tous droits réservés !</p>
+  </footer>
+</body>
+
+</html>

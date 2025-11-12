@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="140" viewBox="0 0 200 140" role="img" aria-label="Icône application mobile">
+  <rect width="100%" height="100%" rx="12" fill="#ffffff" stroke="#e6e9f2"/>
+  <rect x="74" y="12" width="52" height="8" rx="4" fill="#667eea"/>
++  <rect x="54" y="30" width="92" height="80" rx="10" fill="#f5f7fa"/>
++  <circle cx="100" cy="90" r="6" fill="#764ba2"/>
++  <rect x="90" y="36" width="20" height="8" rx="2" fill="#5568d3"/>
++  <rect x="74" y="120" width="52" height="6" rx="3" fill="#e9eefc"/>
+</svg>
